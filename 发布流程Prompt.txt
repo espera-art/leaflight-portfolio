@@ -29,7 +29,7 @@ Leaflight-网站部署包/
 ```
 
 已知校验值：
-- `index.html` 大小 **4,059,366 字节**，SHA-256 为 `717b46230b0a52c4f518597dea7d754397af7f5fc596429d0bc42e4eb93735c1`。
+- `index.html` 大小 **4,059,598 字节**，SHA-256 为 `ef5aae7a04a6b1fb313ca83021c08d289878cc14a19dfd68a1b588d2b3964af5`。
 - `Leaflight-media` 共 **106 个文件**，约 147,829,442 字节（141 MiB）。
 - 最大文件是 `video/video-01.mp4`（45,546,682 字节，约 43.44 MiB）；其次是 `video/video-02.mp4`（26,643,418 字节，约 25.41 MiB）。
 - 页面是静态 HTML；房间、脚本和字体已内嵌，但头像、图片、封面和视频从同级的 `Leaflight-media` 读取。**不能只上传 index.html。**
@@ -61,7 +61,7 @@ Leaflight-网站部署包/
 (Get-ChildItem -LiteralPath .\Leaflight-media\video -File).Count
 ```
 
-   预期依次为 4059366、给定 SHA-256、106、24、19、58、4。同时确认 `.nojekyll` 存在且为空，`licenses` 内有两份文本，`NOTICE.txt` 包含 Folder Float 和字体授权说明，三条媒体索引中没有任何缺失或大小写变化。若有任何不符，不要继续上传，先报告。
+   预期依次为 4059598、给定 SHA-256、106、24、19、58、4。同时确认 `.nojekyll` 存在且为空，`licenses` 内有两份文本，`NOTICE.txt` 包含 Folder Float 和字体授权说明，三条媒体索引中没有任何缺失或大小写变化。若有任何不符，不要继续上传，先报告。
 3. **用子路径测试**：GitHub Pages 项目站点通常位于 `https://用户名.github.io/仓库名/`，不是根域名。请把站点目录复制到一个名为 `portfolio` 的临时父目录下（或者用等价方式映射），从父目录启动本地静态服务器，例如：
 
 ```powershell
