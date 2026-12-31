@@ -1,0 +1,29 @@
+Desktop folder motion inspired by React Bits Folder Float, https://www.reactbits.dev/micro/folder-float. Implemented independently in CSS.
+React, React DOM, Scheduler: Copyright (c) Meta Platforms, Inc. and affiliates.
+Three.js: Copyright (c) 2010-2024 three.js authors.
+MIT License (React, React DOM, Scheduler and Three.js)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Embedded fonts
+Leaflight Serif is a character subset of Noto Serif SC (Copyright 2012 Google Inc. All Rights Reserved; SIL OFL 1.1, https://fonts.google.com/noto/specimen/Noto+Serif+SC). Full license: public/licenses/NotoSerifSC-OFL.txt.
+Leaflight Type is a character subset of Courier Prime (Copyright 2015 The Courier Prime Project Authors; SIL OFL 1.1, https://github.com/quoteunquoteapps/CourierPrime). Full license: public/licenses/CourierPrime-OFL.txt.
+
+Works presentation reference
+The four-folder collage and the image/video presentation forms were inspired by Locker Folio (https://github.com/qzz0518/locker-folio), whose original visual concept is credited to Xiaohongshu creator momo. This project reimplements the presentation in its own visual style and uses only the owner's supplied media.
